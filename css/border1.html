@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Border 1</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+         body {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(55, 146, 207);
+        }
+        #perent {
+            width: 50%;
+         height: auto;
+         margin: auto;   
+        background-color: white;
+        padding: 25px;
+        display: flex;
+        flex-direction: row;
+        margin-top: 5%;
+        border-top: solid 5px blue;
+        }
+        .box1 {
+            width: 25%;
+            height: 200px;
+            padding: 20px;
+            margin-top: 5%;
+            background-color: white;
+            border-right: solid 1px rgb(124, 54, 54);
+        }
+        .box2 {
+            width: 60%;
+            height: 200px;
+            padding: 25px;
+        }
+        .box3 {
+            width: 15%;
+            height: 200px;
+            padding: 0;
+        }
+        #btn {
+        width: 40px;
+        height: 40px;
+        border: solid 2px red;
+        background-color: white;
+        font-size: 20px; 
+        }
+        .bi-pencil-square {
+            color: blue;
+        } 
+        .box1 img {
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div id="perent">
+        <div class="box1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPmeRcu8VyH_2anjyGVuL6qeA1YGiPCNUV6w&s" width="150px" height="150px" alt="">
+        </div>
+        <div class="box2"></div>
+        <div class="box3">
+            <button type="button" id="btn"><span class="bi bi-pencil-square"></span></button>
+        </div>
+    </div>
+</body>
+</html>

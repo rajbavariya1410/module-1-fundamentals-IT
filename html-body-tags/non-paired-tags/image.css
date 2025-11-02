@@ -1,0 +1,21 @@
+body {
+    background-color: gray;
+}
+div {
+    width: 60%;
+    height: auto;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+}
+img {
+    margin: 40px;
+}
+div h1 {
+    text-align: center;
+    color: aqua;
+    font-size: 55px;
+}
+img:hover {
+    filter: brightness(50%);
+}

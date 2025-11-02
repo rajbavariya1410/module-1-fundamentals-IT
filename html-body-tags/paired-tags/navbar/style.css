@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-size: 22px;
+    overflow-x: hidden;
+    background:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbz8VkmcD8Ff-swGEDIu1mUQrPoNAotqR67A&s);
+}
+header {
+    width: 100%px;
+    height: 50px;
+    position: sticky;
+    top: 0;
+}
+nav {
+    background: black;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    font-size: 22px;
+    text-align: center;
+}
+section {
+    background: white;
+    width: 80%;
+    height: 800px;
+    margin-left: 10%;
+    margin-top: 5%;
+    text-align: center;
+    font-size: 22px;
+    color: white;
+}
+footer {
+    width: 100%;
+    height: 350px;
+    background-color: black;
+    margin-top: 5%;
+    text-align: right;
+    color: white;
+    font-size: 22px;
+    color: orangered;
+}
+a {
+    padding: 30px;
+    text-decoration: none;
+    color: white;
+    
+}
+button {
+    border-radius: 20%;
+    margin: 10px;
+    width: 70px;
+    height: 30px;
+}
+input {
+    border-radius: 10%;
+    height: 30px;
+    width: 300px;
+}
+iframe {
+    width: 100%;
+    height: 100%;
+}
